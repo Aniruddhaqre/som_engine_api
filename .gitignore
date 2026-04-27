@@ -1,0 +1,5 @@
+.venv/
+.env
+SAtokenGGSC.json
+tests/
+_pycache_/

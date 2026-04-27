@@ -1,0 +1,8 @@
+fastapi[all]
+uvicorn
+pydantic
+python-dotenv
+google-cloud-bigquery
+google-auth
+vertexai
+requests
